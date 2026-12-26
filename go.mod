@@ -83,3 +83,7 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	howett.net/plist v1.0.0 // indirect
 )
+
+replace github.com/amidaware/taskmaster => github.com/misakano7545/taskmaster v0.0.0-20220111015025-c9cd178bbbf2
+
+replace github.com/wh1te909/trmm-shared => github.com/misakano7545/trmm-shared v0.0.0-20220227075846-f9f757361139
